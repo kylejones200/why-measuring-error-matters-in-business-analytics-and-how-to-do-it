@@ -59,7 +59,7 @@ mape = np.mean(np.abs((np.array(y_true) - np.array(y_pred)) / np.array(y_true)))
 MAPE is helpful when business leaders care about percent error. "Off by 5%" is easier to explain than "off by \$12,000." But MAPE fails when actuals are close to zero --- it explodes to infinity. That's why many analysts prefer Symmetric MAPE (sMAPE).
 
 ``` 
-smape = np.mean(2 * np.abs(y_pred - y_true) / (np.abs(y_true) + np.abs(y_pred))) * 100
+smape = np.mean(2 * np.abs(np.array(y_pred) - np.array(y_true)) / (np.abs(np.array(y_true)) + np.abs(np.array(y_pred)))) * 100
 ```
 
 sMAPE avoids the division-by-zero problem and gives more stable results in low-value contexts.
