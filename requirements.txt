@@ -50,8 +50,6 @@ python-dateutil==2.9.0.post0
     # via
     #   matplotlib
     #   pandas
-pyyaml==6.0.3
-    # via why-measuring-error-matters-in-business-an
 scikit-learn==1.8.0
     # via why-measuring-error-matters-in-business-an
 scipy==1.17.1
