@@ -14,28 +14,9 @@ Understanding error is not just about statistics. It's about impact. The kind of
 
 Medium article: [Why Measuring Error Matters in Business Analytics (and How to Do It)](https://medium.com/@kylejones_47003/why-measuring-error-matters-in-business-analytics-and-how-to-do-it-2ef47d2d5dc1)
 
-## Project Structure
+## Code
 
-```
-.
-├── README.md           # This file
-├── main.py            # Main entry point
-├── config.yaml        # Configuration file
-├── requirements.txt   # Python dependencies
-├── src/               # Core functions
-│   ├── core.py        # Error measurement functions
-│   └── plotting.py    # Tufte-style plotting utilities
-├── tests/             # Unit tests
-├── data/              # Data files
-└── images/            # Generated plots and figures
-```
-
-## Configuration
-
-Edit `config.yaml` to customize:
-- Data source or synthetic generation
-- Model noise level
-- Output settings
+The code is in [article.md](article.md).
 
 ## Error Metrics
 
@@ -49,7 +30,6 @@ Comprehensive error measurement:
 
 ## Caveats
 
-- By default, generates synthetic prediction data.
 - Error metrics should be interpreted in context.
 - MAPE may be undefined for zero actual values.
 
